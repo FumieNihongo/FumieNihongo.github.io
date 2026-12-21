@@ -1,0 +1,131 @@
+import type { Course } from "@/types";
+
+/** Danh sách khóa học — thêm khóa mới bằng cách thêm một phần tử vào mảng. */
+export const courses: Course[] = [
+  {
+    slug: "tieng-nhat-so-cap-n5",
+    code: "N5",
+    title: "Tiếng Nhật Sơ cấp N5",
+    jpTitle: "初級 N5",
+    level: "N5",
+    tagline: "Bắt đầu đúng cách – xây nền tảng vững chắc từ con số 0.",
+    cover: { alt: "Khóa học tiếng Nhật sơ cấp N5", kanji: "あ", theme: "sakura" },
+    audience: ["Người mới bắt đầu học tiếng Nhật", "Người mất gốc muốn học lại bài bản"],
+    highlights: [
+      "Học bảng chữ cái, từ vựng, Kanji và ngữ pháp cơ bản",
+      "Luyện nghe, nói, đọc, viết",
+      "Xây dựng nền tảng vững chắc để tiếp tục học N4",
+    ],
+    outcomes: [
+      "Đọc, viết thành thạo Hiragana và Katakana",
+      "Nắm vững từ vựng, Kanji và ngữ pháp trình độ N5",
+      "Giao tiếp được các tình huống cơ bản hằng ngày",
+      "Sẵn sàng chuyển tiếp lên trình độ N4",
+    ],
+    modules: [
+      { title: "Chữ cái & phát âm", items: ["Hiragana, Katakana", "Trường âm, âm ngắt, âm ghép", "Ngữ điệu và phát âm chuẩn"] },
+      { title: "Từ vựng & Kanji", items: ["Từ vựng theo chủ đề đời sống", "Kanji cơ bản: cách đọc, cách viết", "Ôn tập bằng bài tập sau buổi"] },
+      { title: "Ngữ pháp cơ bản", items: ["Câu khẳng định, phủ định, nghi vấn", "Trợ từ cơ bản", "Thể ます, thể て và các mẫu câu thông dụng"] },
+      { title: "4 kỹ năng", items: ["Nghe – nói qua hội thoại ngắn", "Đọc hiểu đoạn văn đơn giản", "Viết câu, đoạn giới thiệu bản thân"] },
+    ],
+    formats: ["Nhóm nhỏ", "1-1", "Online qua Zoom"],
+    pricingId: "group",
+  },
+  {
+    slug: "tieng-nhat-so-cap-n4",
+    code: "N4",
+    title: "Tiếng Nhật Sơ cấp N4",
+    jpTitle: "初級 N4",
+    level: "N4",
+    tagline: "Củng cố – mở rộng – vận dụng vào giao tiếp thực tế.",
+    cover: { alt: "Khóa học tiếng Nhật sơ cấp N4", kanji: "学", theme: "matcha" },
+    audience: ["Người đã có kiến thức N5", "Người học N4 nhưng kiến thức chưa vững"],
+    highlights: [
+      "Củng cố và mở rộng ngữ pháp, từ vựng, Kanji",
+      "Luyện đọc hiểu và nghe hiểu",
+      "Tăng cường vận dụng kiến thức vào giao tiếp thực tế",
+    ],
+    outcomes: [
+      "Nắm chắc ngữ pháp, từ vựng, Kanji trình độ N4",
+      "Đọc hiểu và nghe hiểu các nội dung quen thuộc",
+      "Diễn đạt ý kiến, kinh nghiệm bằng câu dài hơn",
+      "Có nền tảng để học Kaiwa hoặc lên trung cấp",
+    ],
+    modules: [
+      { title: "Ôn tập & lấp lỗ hổng N5", items: ["Kiểm tra lại kiến thức nền", "Củng cố phần còn yếu"] },
+      { title: "Ngữ pháp N4", items: ["Thể thông thường, thể khả năng, thể ý chí", "Câu điều kiện, câu bị động, sai khiến", "Kính ngữ cơ bản"] },
+      { title: "Từ vựng & Kanji mở rộng", items: ["Từ vựng theo chủ đề đời sống – công việc", "Kanji N4 trong ngữ cảnh"] },
+      { title: "Đọc hiểu – nghe hiểu – vận dụng", items: ["Luyện đọc đoạn văn, thông báo", "Luyện nghe hội thoại tự nhiên", "Thực hành nói theo tình huống"] },
+    ],
+    formats: ["Nhóm nhỏ", "1-1", "Online qua Zoom"],
+    pricingId: "group",
+  },
+  {
+    slug: "kaiwa-giao-tiep-tieng-nhat",
+    code: "会話",
+    title: "Kaiwa – Giao tiếp tiếng Nhật",
+    jpTitle: "会話",
+    level: "Kaiwa",
+    tagline: "Biết ngữ pháp rồi – giờ là lúc nói được, nói tự nhiên.",
+    cover: { alt: "Khóa học Kaiwa giao tiếp tiếng Nhật", kanji: "話", theme: "sora" },
+    audience: [
+      "Người đã có nền tảng tiếng Nhật nhưng thiếu phản xạ",
+      "Người muốn giao tiếp tự nhiên hơn với người Nhật",
+    ],
+    highlights: [
+      "Học 1-1 hoặc nhóm nhỏ",
+      "Hội thoại theo chủ đề đời sống và công việc",
+      "Sửa phát âm, cách diễn đạt và lỗi ngữ pháp",
+      "Rèn luyện phản xạ và tư duy bằng tiếng Nhật",
+    ],
+    outcomes: [
+      "Phản xạ nhanh hơn trong hội thoại",
+      "Phát âm, ngữ điệu tự nhiên hơn",
+      "Diễn đạt đúng ngữ cảnh, lịch sự phù hợp",
+      "Tự tin trò chuyện với người Nhật trong đời sống và công việc",
+    ],
+    modules: [
+      { title: "Chủ đề đời sống", items: ["Giới thiệu, làm quen", "Mua sắm, ăn uống, đi lại", "Sở thích, kế hoạch, kinh nghiệm"] },
+      { title: "Chủ đề công việc", items: ["Chào hỏi, báo cáo – liên lạc – thảo luận", "Gọi điện, nhờ vả, xin phép", "Họp và trao đổi với đồng nghiệp"] },
+      { title: "Sửa lỗi trực tiếp", items: ["Phát âm, ngữ điệu", "Cách diễn đạt tự nhiên", "Lỗi ngữ pháp thường gặp"] },
+      { title: "Phản xạ & tư duy", items: ["Role-play tình huống", "Hỏi – đáp nhanh", "Luyện tư duy trực tiếp bằng tiếng Nhật"] },
+    ],
+    formats: ["1-1", "Nhóm nhỏ", "Online qua Zoom"],
+    pricingId: "kaiwa-1-1",
+  },
+  {
+    slug: "luyen-phong-van-tieng-nhat",
+    code: "面接",
+    title: "Luyện phỏng vấn tiếng Nhật",
+    jpTitle: "面接対策",
+    level: "Phỏng vấn",
+    tagline: "Chuẩn bị kỹ – trả lời chuyên nghiệp – tự tin trước nhà tuyển dụng Nhật.",
+    cover: { alt: "Khóa luyện phỏng vấn tiếng Nhật", kanji: "面", theme: "kin" },
+    audience: [
+      "Người chuẩn bị phỏng vấn xin việc tại công ty Nhật Bản",
+      "Người muốn trình bày bản thân chuyên nghiệp bằng tiếng Nhật",
+    ],
+    highlights: [
+      "Luyện giới thiệu bản thân",
+      "Thực hành trả lời các câu hỏi phỏng vấn thường gặp",
+      "Học cách diễn đạt lịch sự, chuyên nghiệp",
+      "Mô phỏng phỏng vấn thực tế, nhận xét và chỉnh sửa câu trả lời",
+    ],
+    outcomes: [
+      "Có bài giới thiệu bản thân hoàn chỉnh, tự nhiên",
+      "Trả lời mạch lạc các câu hỏi phỏng vấn thường gặp",
+      "Sử dụng kính ngữ và tác phong phù hợp",
+      "Tự tin hơn khi bước vào buổi phỏng vấn thật",
+    ],
+    modules: [
+      { title: "Giới thiệu bản thân (自己紹介)", items: ["Xây dựng nội dung theo hồ sơ cá nhân", "Luyện cách nói tự nhiên, rõ ràng"] },
+      { title: "Câu hỏi thường gặp", items: ["Lý do ứng tuyển, điểm mạnh – điểm yếu", "Kinh nghiệm làm việc, định hướng tương lai", "Câu hỏi ngược lại nhà tuyển dụng"] },
+      { title: "Diễn đạt lịch sự", items: ["Kính ngữ, khiêm nhường ngữ", "Cách nói chuyên nghiệp trong phỏng vấn"] },
+      { title: "Mô phỏng phỏng vấn", items: ["Phỏng vấn thử như thật", "Nhận xét chi tiết và chỉnh sửa câu trả lời"] },
+    ],
+    formats: ["1-1", "Online qua Zoom"],
+    pricingId: "interview",
+  },
+];
+
+export const getCourse = (slug: string) => courses.find((c) => c.slug === slug);
