@@ -13,11 +13,27 @@ npm run build      # xuất website tĩnh vào thư mục out/
 
 Thư mục `out/` có thể tải thẳng lên bất kỳ hosting nào: Vercel, Netlify, Cloudflare Pages, GitHub Pages, hosting cPanel...
 
+## Trang chủ: Khóa học video (membership)
+
+Trang chủ `/` giới thiệu khóa học tiếng Nhật online qua video: 3 chương trình (Phát âm – Luyện nghe – Luyện nói), thử thách phát âm hằng tháng, bảng giá các gói và form đăng ký thanh toán bằng chuyển khoản / QR.
+
+| Muốn sửa | Mở file |
+|---|---|
+| Câu chuyện của Fumie, chương trình, thử thách, **giá các gói**, FAQ | `src/data/membership.ts` |
+| **Thông tin chuyển khoản** (ngân hàng, số tài khoản, chủ tài khoản) | `payment` trong `src/config/site.ts` |
+| Video giới thiệu YouTube | `introVideoId` trong `src/config/site.ts` |
+
+- **Giá:** điền số vào `price` của từng gói (ví dụ `price: 290000`). Để `null` thì hiển thị "Đang cập nhật".
+- **Mã QR:** khi điền đủ `bankId` (mã VietQR, ví dụ `VCB`, `TCB`, `MB`, `ACB`, `BIDV`, `ICB`), `accountNumber`, `accountName`, website tự tạo mã QR (qua dịch vụ img.vietqr.io) có sẵn số tiền và nội dung chuyển khoản `FUMIE <số điện thoại>`.
+- **Quy trình:** học viên điền form → thấy thông tin chuyển khoản/QR → gửi ảnh giao dịch qua Zalo → Fumie kích hoạt thủ công. Nếu đã cấu hình `NEXT_PUBLIC_FORM_ENDPOINT`, thông tin đăng ký cũng được gửi về email.
+- Các lớp học trực tiếp qua Zoom (trang chủ cũ) chuyển sang `/lop-hoc-truc-tiep/`.
+
 ## Các trang
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `/` | Trang chủ đủ 11 phần: Hero, khóa học, lộ trình, phương pháp, giáo viên, học phí, cảm nhận, blog, FAQ, đăng ký |
+| `/` | Khóa học video (membership): chương trình, thử thách, bảng giá, đăng ký chuyển khoản/QR |
+| `/lop-hoc-truc-tiep/` | Lớp học trực tiếp qua Zoom: khóa học, lộ trình, phương pháp, giáo viên, học phí, cảm nhận, FAQ, đăng ký tư vấn |
 | `/khoa-hoc/` | Danh sách khóa học + học phí |
 | `/khoa-hoc/<slug>/` | Chi tiết từng khóa (N5, N4, Kaiwa, Phỏng vấn) |
 | `/lo-trinh-hoc/` | Lộ trình & quy trình học 5 bước |

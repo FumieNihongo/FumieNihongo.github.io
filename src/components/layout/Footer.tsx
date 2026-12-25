@@ -43,7 +43,7 @@ export function Footer() {
         <div>
           <h2 className="mb-4 text-sm font-semibold tracking-widest text-white uppercase">Khám phá</h2>
           <ul className="space-y-2.5 text-sm">
-            {mainNav.slice(1).map((n) => (
+            {[...mainNav.slice(1), { label: "Lộ trình học", href: "/lo-trinh-hoc/" }, { label: "Tài liệu học tập", href: "/tai-lieu/" }].map((n) => (
               <li key={n.href}><Link href={n.href} className="hover:text-sakura">{n.label}</Link></li>
             ))}
           </ul>

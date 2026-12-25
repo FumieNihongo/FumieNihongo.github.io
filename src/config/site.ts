@@ -40,7 +40,27 @@ export const siteConfig = {
     messenger: "https://m.me/",
     tiktok: "https://www.tiktok.com/",
     zalo: "https://zalo.me/0900000000",
+    /** Để trống = chưa hiển thị */
+    youtube: "",
+    podcast: "",
   },
+
+  /**
+   * THÔNG TIN CHUYỂN KHOẢN cho khóa học video (membership)
+   * - bankId: mã ngân hàng theo VietQR, ví dụ "VCB", "TCB", "MB", "ACB", "VPB", "BIDV", "ICB" (VietinBank)
+   * - Điền đủ bankId + accountNumber + accountName thì website tự tạo mã QR chuyển khoản.
+   */
+  payment: {
+    bankName: "",
+    bankId: "",
+    accountNumber: "",
+    accountName: "",
+    /** Nội dung chuyển khoản = transferPrefix + số điện thoại học viên */
+    transferPrefix: "FUMIE",
+  },
+
+  /** ID video YouTube giới thiệu (phần sau "v=" trong link). Để trống = chưa hiển thị */
+  introVideoId: "",
 
   /** Form đăng ký: URL nhận dữ liệu (Formspree, Google Apps Script...). Để trống = chế độ demo */
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "",
@@ -54,12 +74,16 @@ export const siteConfig = {
 
 export const mainNav: NavItem[] = [
   { label: "Trang chủ", href: "/" },
-  { label: "Khóa học", href: "/khoa-hoc/" },
-  { label: "Lộ trình học", href: "/lo-trinh-hoc/" },
+  { label: "Chương trình", href: "/#chuong-trinh" },
+  { label: "Bảng giá", href: "/#bang-gia" },
+  { label: "Lớp 1-1 & nhóm", href: "/lop-hoc-truc-tiep/" },
   { label: "Về giáo viên", href: "/giao-vien/" },
-  { label: "Tài liệu học tập", href: "/tai-lieu/" },
   { label: "Blog", href: "/blog/" },
   { label: "Liên hệ", href: "/lien-he/" },
 ];
 
+/** Nút nổi bật trên thanh menu */
+export const headerCta = { label: "ĐĂNG KÝ HỌC", href: "/#dang-ky" };
+
+/** Đăng ký tư vấn lớp học trực tiếp qua Zoom */
 export const consultHref = "/lien-he/#dang-ky";

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { consultHref, mainNav } from "@/config/site";
+import { headerCta, mainNav } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "./Logo";
@@ -25,7 +25,8 @@ export function Header() {
     document.body.style.overflow = open ? "hidden" : "";
   }, [open]);
 
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname?.startsWith(href.replace(/\/$/, "")));
+  const isActive = (href: string) =>
+    href.includes("#") ? false : href === "/" ? pathname === "/" : pathname?.startsWith(href.replace(/\/$/, ""));
 
   return (
     <header
@@ -58,10 +59,10 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <Link
-            href={consultHref}
+            href={headerCta.href}
             className="hidden rounded-full bg-rose px-5 py-2.5 text-sm font-semibold tracking-wide whitespace-nowrap text-white shadow-[0_8px_20px_-8px_rgb(184_92_112/0.7)] transition hover:bg-rose-dark sm:inline-flex"
           >
-            ĐĂNG KÝ TƯ VẤN
+            {headerCta.label}
           </Link>
           <button
             type="button"
@@ -90,6 +91,7 @@ export function Header() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  onClick={() => setOpen(false)}
                   className={cn("flex items-center justify-between py-4 text-lg font-medium", isActive(item.href) ? "text-rose" : "text-ink")}
                 >
                   {item.label}
@@ -98,8 +100,8 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Link href={consultHref} className="mt-6 flex w-full justify-center rounded-full bg-rose py-4 font-semibold text-white">
-            ĐĂNG KÝ TƯ VẤN
+          <Link href={headerCta.href} onClick={() => setOpen(false)} className="mt-6 flex w-full justify-center rounded-full bg-rose py-4 font-semibold text-white">
+            {headerCta.label}
           </Link>
           <p className="jp mt-8 text-center text-sm text-rose/70">日本語を一緒に勉強しましょう！</p>
         </nav>

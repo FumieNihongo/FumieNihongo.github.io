@@ -1,9 +1,16 @@
-import { faqs } from "@/data/faqs";
+import { faqs as defaultFaqs } from "@/data/faqs";
+import type { FaqItem } from "@/types";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-export function Faq() {
+export function Faq({
+  faqs = defaultFaqs,
+  description = "Chưa thấy câu hỏi của bạn? Nhắn tin trực tiếp cho Fumie qua Zalo hoặc Facebook nhé.",
+}: {
+  faqs?: FaqItem[];
+  description?: string;
+}) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -14,7 +21,7 @@ export function Faq() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <SectionHeading align="left" jp="よくある質問" title="CÂU HỎI THƯỜNG GẶP" description="Chưa thấy câu hỏi của bạn? Nhắn tin trực tiếp cho Fumie qua Zalo hoặc Facebook nhé." />
+          <SectionHeading align="left" jp="よくある質問" title="CÂU HỎI THƯỜNG GẶP" description={description} />
         </div>
         <Reveal className="space-y-3">
           {faqs.map((f, i) => (
