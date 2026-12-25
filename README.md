@@ -21,11 +21,13 @@ Trang chủ `/` giới thiệu khóa học tiếng Nhật online qua video: 3 ch
 |---|---|
 | Câu chuyện của Fumie, chương trình, thử thách, **giá các gói**, FAQ | `src/data/membership.ts` |
 | **Thông tin chuyển khoản** (ngân hàng, số tài khoản, chủ tài khoản) | `payment` trong `src/config/site.ts` |
-| Video giới thiệu YouTube | `introVideoId` trong `src/config/site.ts` |
+| **Video nền phần đầu trang** (tự chạy, không tiếng, lặp lại) | `heroVideo` trong `src/config/site.ts`, file đặt trong `public/videos/` |
+| Video giới thiệu YouTube (mục "Xin chào") | `introVideoId` trong `src/config/site.ts` |
 
 - **Giá:** điền số vào `price` của từng gói (ví dụ `price: 290000`). Để `null` thì hiển thị "Đang cập nhật".
 - **Mã QR:** khi điền đủ `bankId` (mã VietQR, ví dụ `VCB`, `TCB`, `MB`, `ACB`, `BIDV`, `ICB`), `accountNumber`, `accountName`, website tự tạo mã QR (qua dịch vụ img.vietqr.io) có sẵn số tiền và nội dung chuyển khoản `FUMIE <số điện thoại>`.
 - **Quy trình:** học viên điền form → thấy thông tin chuyển khoản/QR → gửi ảnh giao dịch qua Zalo → Fumie kích hoạt thủ công. Nếu đã cấu hình `NEXT_PUBLIC_FORM_ENDPOINT`, thông tin đăng ký cũng được gửi về email.
+- **Video nền:** hiện đang dùng video mẫu `public/videos/hero-demo.mp4` (hoạt họa hoa anh đào, chữ kana). Thay bằng video thật: chép file MP4 (H.264, 16:9, 10–20 giây, dưới 3 MB) và ảnh poster vào `public/videos/`, sửa `src`, `poster` và đặt `isSample: false`. Để `src: ""` để quay lại ảnh chân dung. Video tự tắt với người dùng bật "giảm chuyển động".
 - Các lớp học trực tiếp qua Zoom (trang chủ cũ) chuyển sang `/lop-hoc-truc-tiep/`.
 
 ## Các trang

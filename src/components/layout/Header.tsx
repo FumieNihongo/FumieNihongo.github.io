@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { headerCta, mainNav } from "@/config/site";
+import { headerCta, mainNav, siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "./Logo";
@@ -25,6 +25,9 @@ export function Header() {
     document.body.style.overflow = open ? "hidden" : "";
   }, [open]);
 
+  // Trang chủ có video nền: giữ nền sáng cho thanh menu để chữ luôn dễ đọc
+  const overVideo = pathname === "/" && Boolean(siteConfig.heroVideo.src);
+
   const isActive = (href: string) =>
     href.includes("#") ? false : href === "/" ? pathname === "/" : pathname?.startsWith(href.replace(/\/$/, ""));
 
@@ -32,7 +35,11 @@ export function Header() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
-        scrolled || open ? "border-b border-beige-dark/60 bg-cream/90 shadow-[0_4px_20px_-12px_rgba(52,52,52,.25)] backdrop-blur-md" : "bg-transparent",
+        scrolled || open
+          ? "border-b border-beige-dark/60 bg-cream/90 shadow-[0_4px_20px_-12px_rgba(52,52,52,.25)] backdrop-blur-md"
+          : overVideo
+            ? "bg-cream/80 backdrop-blur-md"
+            : "bg-transparent",
       )}
     >
       <div className="container-x flex h-[4.5rem] max-w-7xl! items-center justify-between gap-4">

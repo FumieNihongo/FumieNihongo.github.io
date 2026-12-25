@@ -59,6 +59,18 @@ export const siteConfig = {
     transferPrefix: "FUMIE",
   },
 
+  /**
+   * VIDEO NỀN phần đầu trang chủ (tự chạy, không tiếng, lặp lại).
+   * Đặt file vào /public/videos rồi điền đường dẫn. Để src = "" thì dùng ảnh chân dung như cũ.
+   * Gợi ý: video 10–20 giây, ngang 16:9, 1280×720, MP4 (H.264), dung lượng dưới 3 MB.
+   */
+  heroVideo: {
+    src: "/videos/hero-demo.mp4",
+    poster: "/videos/hero-demo.jpg",
+    /** true = đang dùng video mẫu, hiển thị nhãn "Video mẫu" */
+    isSample: true,
+  },
+
   /** ID video YouTube giới thiệu (phần sau "v=" trong link). Để trống = chưa hiển thị */
   introVideoId: "",
 
