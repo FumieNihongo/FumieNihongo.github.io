@@ -68,10 +68,10 @@ export function ContactForm() {
           // Tên mục bằng tiếng Việt để email thông báo dễ đọc
           body: JSON.stringify({
             _subject: `Đăng ký tư vấn mới – ${payload.fullName}`,
-            ...(payload.email ? { _replyto: payload.email } : {}),
             "Họ và tên": payload.fullName,
             "Số điện thoại / Zalo": payload.phone,
-            Email: payload.email || "(không điền)",
+            // Formspree chỉ nhận mục Email khi là địa chỉ hợp lệ → bỏ trống thì không gửi mục này
+            ...(payload.email ? { Email: payload.email, _replyto: payload.email } : {}),
             "Khóa học quan tâm": payload.course,
             "Trình độ hiện tại": payload.level,
             "Mục tiêu học tập": payload.goal || "(không chọn)",
