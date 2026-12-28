@@ -65,7 +65,20 @@ export function ContactForm() {
         const res = await fetch(siteConfig.formEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ ...payload, submittedAt: new Date().toISOString(), page: window.location.href }),
+          // Tên mục bằng tiếng Việt để email thông báo dễ đọc
+          body: JSON.stringify({
+            _subject: `Đăng ký tư vấn mới – ${payload.fullName}`,
+            ...(payload.email ? { _replyto: payload.email } : {}),
+            "Họ và tên": payload.fullName,
+            "Số điện thoại / Zalo": payload.phone,
+            Email: payload.email || "(không điền)",
+            "Khóa học quan tâm": payload.course,
+            "Trình độ hiện tại": payload.level,
+            "Mục tiêu học tập": payload.goal || "(không chọn)",
+            "Nội dung cần tư vấn": payload.message || "(không có)",
+            "Thời gian gửi": new Date().toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh" }),
+            "Trang gửi": window.location.href,
+          }),
         });
         if (!res.ok) throw new Error(String(res.status));
       } else {

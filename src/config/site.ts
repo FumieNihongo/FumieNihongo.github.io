@@ -40,7 +40,7 @@ export const siteConfig = {
   },
 
   /** Form đăng ký: URL nhận dữ liệu (Formspree, Google Apps Script...). Để trống = chế độ demo */
-  formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "",
+  formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT || "https://formspree.io/f/mbgywjkl",
 
   /** Google Analytics 4 — điền mã G-XXXX vào biến môi trường NEXT_PUBLIC_GA_ID */
   gaId: process.env.NEXT_PUBLIC_GA_ID || "",
