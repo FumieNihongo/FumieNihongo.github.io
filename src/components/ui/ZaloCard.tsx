@@ -2,6 +2,7 @@ import Image from "next/image";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { SocialIcon } from "./Icon";
+import { ZaloLink } from "./ZaloLink";
 
 /** Thẻ liên hệ Zalo: mã QR (quét bằng điện thoại) + nút mở Zalo */
 export function ZaloCard({ className, compact }: { className?: string; compact?: boolean }) {
@@ -20,14 +21,11 @@ export function ZaloCard({ className, compact }: { className?: string; compact?:
           Liên hệ qua Zalo
         </p>
         <p className="mt-1.5 text-sm leading-6 text-ink-soft">Mở Zalo, quét mã QR để nhắn tin trực tiếp với Fumie.</p>
-        <a
-          href={siteConfig.zalo.link}
-          target="_blank"
-          rel="noopener noreferrer"
+        <ZaloLink
           className="mt-3 inline-flex rounded-full bg-[#0068ff] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0055d4]"
         >
           Mở Zalo
-        </a>
+        </ZaloLink>
       </div>
     </div>
   );

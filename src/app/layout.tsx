@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingContact } from "@/components/layout/FloatingContact";
+import { ZaloQrDialog } from "@/components/layout/ZaloQrDialog";
 import { Analytics } from "@/components/layout/Analytics";
 import "./globals.css";
 
@@ -75,6 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <FloatingContact />
+        <ZaloQrDialog />
         <Analytics />
       </body>
     </html>

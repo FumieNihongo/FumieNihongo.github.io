@@ -3,6 +3,7 @@ import { mainNav, siteConfig } from "@/config/site";
 import { courses } from "@/data/courses";
 import Image from "next/image";
 import { Icon } from "@/components/ui/Icon";
+import { ZaloLink } from "@/components/ui/ZaloLink";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -37,10 +38,10 @@ export function Footer() {
           <ul className="space-y-3 text-sm">
             <li className="flex gap-3"><Icon name="video" className="h-5 w-5 shrink-0 text-sakura" />Học online qua Zoom</li>
           </ul>
-          <a href={siteConfig.zalo.link} target="_blank" rel="noopener noreferrer" className="mt-5 flex items-center gap-3 rounded-2xl bg-white/5 p-3 transition hover:bg-white/10">
+          <ZaloLink className="mt-5 flex items-center gap-3 rounded-2xl bg-white/5 p-3 transition hover:bg-white/10">
             <Image src={siteConfig.zalo.qrImage} alt="Mã QR Zalo của Fumie" width={72} height={73} className="shrink-0 rounded-lg bg-white p-1" />
             <span className="text-sm leading-6">Quét mã QR hoặc bấm để <strong className="text-white">nhắn Zalo</strong></span>
-          </a>
+          </ZaloLink>
         </div>
       </div>
       <div className="border-t border-white/10">

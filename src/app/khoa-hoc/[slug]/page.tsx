@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/utils";
 import { siteConfig } from "@/config/site";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { ZaloLink } from "@/components/ui/ZaloLink";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
@@ -135,7 +136,7 @@ export default async function CourseDetailPage({ params }: Props) {
               </dl>
               <div className="mt-6 grid gap-3">
                 <Button href={consult}>ĐĂNG KÝ TƯ VẤN</Button>
-                <Button href={siteConfig.zalo.link} external variant="outline">Nhắn Zalo cho Fumie</Button>
+                <ZaloLink className="inline-flex items-center justify-center gap-2 rounded-full border border-rose/40 bg-white/70 px-6 py-3 text-sm font-semibold tracking-wide text-rose transition-all duration-200 hover:border-rose hover:bg-sakura-50">Nhắn Zalo cho Fumie</ZaloLink>
               </div>
             </div>
             <Link href="/lo-trinh-hoc/" className="mt-4 flex items-center justify-between rounded-2xl bg-beige p-4 text-sm font-semibold hover:text-rose">
