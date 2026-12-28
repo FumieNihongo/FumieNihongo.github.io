@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { headerCta, mainNav, siteConfig } from "@/config/site";
+import { consultHref, mainNav } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "./Logo";
@@ -25,21 +25,13 @@ export function Header() {
     document.body.style.overflow = open ? "hidden" : "";
   }, [open]);
 
-  // Trang chủ có video nền: giữ nền sáng cho thanh menu để chữ luôn dễ đọc
-  const overVideo = pathname === "/" && Boolean(siteConfig.heroVideo.src);
-
-  const isActive = (href: string) =>
-    href.includes("#") ? false : href === "/" ? pathname === "/" : pathname?.startsWith(href.replace(/\/$/, ""));
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname?.startsWith(href.replace(/\/$/, "")));
 
   return (
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
-        scrolled || open
-          ? "border-b border-beige-dark/60 bg-cream/90 shadow-[0_4px_20px_-12px_rgba(52,52,52,.25)] backdrop-blur-md"
-          : overVideo
-            ? "bg-cream/80 backdrop-blur-md"
-            : "bg-transparent",
+        scrolled || open ? "border-b border-beige-dark/60 bg-cream/90 shadow-[0_4px_20px_-12px_rgba(52,52,52,.25)] backdrop-blur-md" : "bg-transparent",
       )}
     >
       <div className="container-x flex h-[4.5rem] max-w-7xl! items-center justify-between gap-4">
@@ -66,10 +58,10 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <Link
-            href={headerCta.href}
+            href={consultHref}
             className="hidden rounded-full bg-rose px-5 py-2.5 text-sm font-semibold tracking-wide whitespace-nowrap text-white shadow-[0_8px_20px_-8px_rgb(184_92_112/0.7)] transition hover:bg-rose-dark sm:inline-flex"
           >
-            {headerCta.label}
+            ĐĂNG KÝ TƯ VẤN
           </Link>
           <button
             type="button"
@@ -98,7 +90,6 @@ export function Header() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  onClick={() => setOpen(false)}
                   className={cn("flex items-center justify-between py-4 text-lg font-medium", isActive(item.href) ? "text-rose" : "text-ink")}
                 >
                   {item.label}
@@ -107,8 +98,8 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Link href={headerCta.href} onClick={() => setOpen(false)} className="mt-6 flex w-full justify-center rounded-full bg-rose py-4 font-semibold text-white">
-            {headerCta.label}
+          <Link href={consultHref} className="mt-6 flex w-full justify-center rounded-full bg-rose py-4 font-semibold text-white">
+            ĐĂNG KÝ TƯ VẤN
           </Link>
           <p className="jp mt-8 text-center text-sm text-rose/70">日本語を一緒に勉強しましょう！</p>
         </nav>
