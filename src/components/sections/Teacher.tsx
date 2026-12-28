@@ -15,7 +15,7 @@ export function Teacher({ full = false }: { full?: boolean }) {
         {!full && <SectionHeading jp="講師紹介" title="GẶP GỠ GIÁO VIÊN FUMIE" />}
         <div className="grid items-start gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal className="mx-auto w-full max-w-sm lg:sticky lg:top-28">
-            <TeacherPortrait className="aspect-[4/5] w-full shadow-lift" />
+            <TeacherPortrait className="w-full shadow-lift" />
             <div className="mt-6 text-center">
               <p className="text-2xl font-bold">Fumie <span className="jp text-base font-medium text-rose">ふみえ先生</span></p>
               <p className="text-ink-soft">{teacher.role}</p>

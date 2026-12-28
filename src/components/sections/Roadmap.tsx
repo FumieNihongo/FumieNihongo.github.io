@@ -17,8 +17,8 @@ export function Roadmap({ withHeading = true }: { withHeading?: boolean }) {
         )}
 
         {/* Lộ trình cấp độ */}
-        <ol className="relative grid gap-5 md:grid-cols-4">
-          <span aria-hidden className="absolute top-10 right-[12%] left-[12%] hidden h-0.5 bg-gradient-to-r from-sakura via-rose/50 to-kin/60 md:block" />
+        <ol className="relative grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <span aria-hidden className="absolute top-10 right-[10%] left-[10%] hidden h-0.5 bg-gradient-to-r from-sakura via-rose/50 to-kin/60 lg:block" />
           {roadmapLevels.map((l, i) => (
             <Reveal as="li" key={l.level} delay={i * 110} className="relative">
               <Link href={l.href} className="group block h-full text-center">

@@ -6,6 +6,7 @@ import { Method } from "@/components/sections/Method";
 import { Teacher } from "@/components/sections/Teacher";
 import { Pricing } from "@/components/sections/Pricing";
 import { Testimonials } from "@/components/sections/Testimonials";
+import { siteConfig } from "@/config/site";
 import { BlogPreview } from "@/components/sections/BlogPreview";
 import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
@@ -20,7 +21,7 @@ export default function HomePage() {
       <Method />
       <Teacher />
       <Pricing />
-      <Testimonials />
+      {siteConfig.show.testimonials && <Testimonials />}
       <BlogPreview />
       <Faq />
       <Contact />

@@ -118,6 +118,7 @@ export default async function CourseDetailPage({ params }: Props) {
                     {course.formats.map((f) => <span key={f} className="rounded-full bg-sakura-50 px-3 py-1 text-rose">{f}</span>)}
                   </dd>
                 </div>
+                {siteConfig.show.pricing && (
                 <div>
                   <dt className="font-semibold text-ink-soft">Học phí tham khảo</dt>
                   <dd className="mt-1">
@@ -126,6 +127,7 @@ export default async function CourseDetailPage({ params }: Props) {
                     <span className="mt-1 block text-xs text-ink-soft">{plan?.name}. {pricingNote}</span>
                   </dd>
                 </div>
+                )}
                 <div>
                   <dt className="font-semibold text-ink-soft">Kiểm tra đầu vào</dt>
                   <dd className="mt-1">Có – để xây dựng lộ trình phù hợp</dd>
@@ -133,7 +135,7 @@ export default async function CourseDetailPage({ params }: Props) {
               </dl>
               <div className="mt-6 grid gap-3">
                 <Button href={consult}>ĐĂNG KÝ TƯ VẤN</Button>
-                <Button href={siteConfig.social.zalo} external variant="outline">Nhắn Zalo cho Fumie</Button>
+                <Button href={siteConfig.zalo.link} external variant="outline">Nhắn Zalo cho Fumie</Button>
               </div>
             </div>
             <Link href="/lo-trinh-hoc/" className="mt-4 flex items-center justify-between rounded-2xl bg-beige p-4 text-sm font-semibold hover:text-rose">

@@ -1,32 +1,9 @@
 import Link from "next/link";
 import { mainNav, siteConfig } from "@/config/site";
 import { courses } from "@/data/courses";
-import { Icon, SocialIcon } from "@/components/ui/Icon";
+import Image from "next/image";
+import { Icon } from "@/components/ui/Icon";
 import { Logo } from "./Logo";
-
-export function SocialLinks({ className = "" }: { className?: string }) {
-  const items = [
-    { name: "facebook", href: siteConfig.social.facebook, label: "Facebook" },
-    { name: "tiktok", href: siteConfig.social.tiktok, label: "TikTok" },
-    { name: "zalo", href: siteConfig.social.zalo, label: "Zalo" },
-  ] as const;
-  return (
-    <div className={`flex gap-3 ${className}`}>
-      {items.map((s) => (
-        <a
-          key={s.name}
-          href={s.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={s.label}
-          className="grid h-10 w-10 place-items-center rounded-full bg-white/10 text-white transition hover:bg-rose"
-        >
-          <SocialIcon name={s.name} className={s.name === "zalo" ? "h-6 w-6 text-[#0068ff]" : "h-5 w-5"} />
-        </a>
-      ))}
-    </div>
-  );
-}
 
 export function Footer() {
   return (
@@ -38,7 +15,6 @@ export function Footer() {
         <div className="sm:col-span-2 lg:col-span-1">
           <Logo light />
           <p className="mt-5 text-sm leading-7">{siteConfig.message}</p>
-          <SocialLinks className="mt-6" />
         </div>
         <div>
           <h2 className="mb-4 text-sm font-semibold tracking-widest text-white uppercase">Khám phá</h2>
@@ -59,11 +35,12 @@ export function Footer() {
         <div>
           <h2 className="mb-4 text-sm font-semibold tracking-widest text-white uppercase">Liên hệ</h2>
           <ul className="space-y-3 text-sm">
-            <li className="flex gap-3"><Icon name="phone" className="h-5 w-5 shrink-0 text-sakura" />Zalo: {siteConfig.contact.phone}</li>
-            <li className="flex gap-3"><Icon name="mail" className="h-5 w-5 shrink-0 text-sakura" /><a href={`mailto:${siteConfig.contact.email}`} className="break-all hover:text-sakura">{siteConfig.contact.email}</a></li>
-            <li className="flex gap-3"><Icon name="clock" className="h-5 w-5 shrink-0 text-sakura" />{siteConfig.contact.workingHours}</li>
             <li className="flex gap-3"><Icon name="video" className="h-5 w-5 shrink-0 text-sakura" />Học online qua Zoom</li>
           </ul>
+          <a href={siteConfig.zalo.link} target="_blank" rel="noopener noreferrer" className="mt-5 flex items-center gap-3 rounded-2xl bg-white/5 p-3 transition hover:bg-white/10">
+            <Image src={siteConfig.zalo.qrImage} alt="Mã QR Zalo của Fumie" width={72} height={73} className="shrink-0 rounded-lg bg-white p-1" />
+            <span className="text-sm leading-6">Quét mã QR hoặc bấm để <strong className="text-white">nhắn Zalo</strong></span>
+          </a>
         </div>
       </div>
       <div className="border-t border-white/10">

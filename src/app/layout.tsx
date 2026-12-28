@@ -24,7 +24,7 @@ const jp = Noto_Sans_JP({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} – Khóa học tiếng Nhật online N5, N4, Kaiwa, Phỏng vấn`,
+    default: `${siteConfig.name} – Khóa học tiếng Nhật online N5, N4, N3, Kaiwa, Phỏng vấn`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -57,8 +57,6 @@ const orgJsonLd = {
   url: siteConfig.url,
   logo: `${siteConfig.url}/icon.svg`,
   description: siteConfig.description,
-  email: siteConfig.contact.email,
-  sameAs: [siteConfig.social.facebook, siteConfig.social.tiktok],
   founder: { "@type": "Person", name: "Fumie", jobTitle: "Giáo viên tiếng Nhật" },
 };
 

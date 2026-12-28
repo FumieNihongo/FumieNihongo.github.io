@@ -1,3 +1,4 @@
+import { siteConfig } from "@/config/site";
 import { learningFormats, pricingNote, pricingPlans } from "@/data/pricing";
 import { Button } from "@/components/ui/Button";
 import { Icon, type IconName } from "@/components/ui/Icon";
@@ -31,6 +32,8 @@ export function Pricing() {
           ))}
         </div>
 
+        {siteConfig.show.pricing && (
+          <>
         <h3 className="mt-14 mb-6 text-center text-lg font-bold">Mức học phí tham khảo</h3>
         <div className="grid items-stretch gap-5 md:grid-cols-3">
           {pricingPlans.map((p, i) => (
@@ -61,6 +64,13 @@ export function Pricing() {
           <Icon name="info" className="mt-0.5 h-4 w-4 shrink-0 text-rose" />
           <span><strong>Lưu ý:</strong> {pricingNote}</span>
         </p>
+          </>
+        )}
+        {!siteConfig.show.pricing && (
+          <p className="mx-auto mt-10 max-w-xl text-center text-ink-soft">
+            Học phí phụ thuộc vào chương trình, thời lượng và hình thức học. Hãy để lại thông tin, Fumie sẽ tư vấn học phí phù hợp với bạn.
+          </p>
+        )}
         <div className="mt-8 text-center">
           <Button href="/lien-he/?muc-dich=hoc-phi#dang-ky" arrow className="py-3.5">NHẬN TƯ VẤN HỌC PHÍ</Button>
         </div>

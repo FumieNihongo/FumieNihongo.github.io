@@ -4,7 +4,7 @@ import { Faq } from "@/components/sections/Faq";
 
 export const metadata = pageMetadata({
   title: "Liên hệ & Đăng ký tư vấn",
-  description: "Đăng ký tư vấn lộ trình học tiếng Nhật miễn phí cùng Fumie. Liên hệ qua Zalo, Facebook, TikTok hoặc Email.",
+  description: "Đăng ký tư vấn lộ trình học tiếng Nhật miễn phí cùng Fumie. Liên hệ nhanh qua Zalo.",
   path: "/lien-he/",
 });
 

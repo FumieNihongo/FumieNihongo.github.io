@@ -14,7 +14,7 @@ export function Faq() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <SectionHeading align="left" jp="よくある質問" title="CÂU HỎI THƯỜNG GẶP" description="Chưa thấy câu hỏi của bạn? Nhắn tin trực tiếp cho Fumie qua Zalo hoặc Facebook nhé." />
+          <SectionHeading align="left" jp="よくある質問" title="CÂU HỎI THƯỜNG GẶP" description="Chưa thấy câu hỏi của bạn? Nhắn tin trực tiếp cho Fumie qua Zalo nhé." />
         </div>
         <Reveal className="space-y-3">
           {faqs.map((f, i) => (

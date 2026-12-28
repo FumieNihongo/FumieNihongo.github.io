@@ -1,22 +1,12 @@
 import { siteConfig } from "@/config/site";
 import { SocialIcon } from "@/components/ui/Icon";
 
-/** Nút liên hệ nhanh Zalo / Messenger cố định góc màn hình */
+/** Nút liên hệ nhanh Zalo cố định góc màn hình */
 export function FloatingContact() {
   return (
-    <div className="fixed right-4 bottom-4 z-40 flex flex-col gap-3 sm:right-6 sm:bottom-6">
+    <div className="fixed right-4 bottom-4 z-40 sm:right-6 sm:bottom-6">
       <a
-        href={siteConfig.social.messenger}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Nhắn tin Facebook Messenger"
-        className="group relative grid h-12 w-12 place-items-center rounded-full bg-gradient-to-br from-[#0a7cff] to-[#a334fa] text-white shadow-lg transition hover:scale-105"
-      >
-        <SocialIcon name="messenger" className="h-6 w-6" />
-        <span className="pointer-events-none absolute right-14 rounded-full bg-ink px-3 py-1 text-xs whitespace-nowrap text-white opacity-0 transition group-hover:opacity-100">Messenger</span>
-      </a>
-      <a
-        href={siteConfig.social.zalo}
+        href={siteConfig.zalo.link}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Nhắn tin Zalo"

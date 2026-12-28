@@ -32,7 +32,7 @@ export function Hero() {
             Xây nền tảng vững chắc – Tự tin giao tiếp – Chinh phục mục tiêu tiếng Nhật.
           </p>
           <p className="mt-4 max-w-xl leading-8 text-pretty text-ink-soft">
-            Các khóa học tiếng Nhật online từ cơ bản đến N4, giao tiếp 1-1 và luyện phỏng vấn. Lộ trình được thiết kế phù hợp với trình độ, mục tiêu và khả năng của từng học viên.
+            Các khóa học tiếng Nhật online từ cơ bản đến trung cấp N3, giao tiếp 1-1 và luyện phỏng vấn. Lộ trình được thiết kế phù hợp với trình độ, mục tiêu và khả năng của từng học viên.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button href="/khoa-hoc/" arrow className="py-3.5">Khám phá khóa học</Button>
@@ -50,8 +50,8 @@ export function Hero() {
 
         <div className="relative mx-auto w-full max-w-[22rem] sm:max-w-sm lg:max-w-md">
           <Sakura className="absolute -top-10 -right-10 z-10 h-40 w-40 sm:h-48 sm:w-48" />
-          <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-t-[999px] rounded-b-3xl border-2 border-rose/25" />
-          <TeacherPortrait className="aspect-[4/5] w-full shadow-lift" priority />
+          <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-full border-2 border-rose/25" />
+          <TeacherPortrait className="w-full shadow-lift" priority />
           <div className="animate-float absolute -bottom-5 -left-4 flex items-center gap-3 rounded-2xl bg-white p-3 pr-5 shadow-lift sm:-left-10">
             <Hanko text="N1" className="h-11 w-11 text-sm" />
             <div>

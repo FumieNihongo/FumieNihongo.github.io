@@ -14,9 +14,9 @@ export function Courses({ withHeading = true }: { withHeading?: boolean }) {
             description="Từ người mới bắt đầu đến người chuẩn bị phỏng vấn — mỗi khóa học được thiết kế cho một mục tiêu rõ ràng."
           />
         )}
-        <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-7">
           {courses.map((c, i) => (
-            <Reveal key={c.slug} delay={(i % 2) * 120}>
+            <Reveal key={c.slug} delay={(i % 3) * 120}>
               <CourseCard course={c} />
             </Reveal>
           ))}

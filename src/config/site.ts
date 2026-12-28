@@ -10,11 +10,12 @@ export const siteConfig = {
   shortName: "Fumie",
   jpSlogan: "日本語を一緒に勉強しましょう！",
   description:
-    "Khóa học tiếng Nhật online từ cơ bản đến N4, Kaiwa giao tiếp 1-1 và luyện phỏng vấn cùng giáo viên Fumie (JLPT N1, 8 năm làm việc tại doanh nghiệp Nhật). Lộ trình cá nhân hóa theo trình độ và mục tiêu.",
+    "Khóa học tiếng Nhật online từ cơ bản đến trung cấp N3, Kaiwa giao tiếp 1-1 và luyện phỏng vấn cùng giáo viên Fumie (JLPT N1, 8 năm làm việc tại doanh nghiệp Nhật). Lộ trình cá nhân hóa theo trình độ và mục tiêu.",
   keywords: [
     "học tiếng Nhật online",
     "tiếng Nhật N5",
     "tiếng Nhật N4",
+    "tiếng Nhật N3",
     "Kaiwa 1-1",
     "luyện phỏng vấn tiếng Nhật",
     "giáo viên tiếng Nhật",
@@ -27,19 +28,15 @@ export const siteConfig = {
     "Học tiếng Nhật không chỉ để vượt qua một kỳ thi, mà còn để có thể tự tin sử dụng tiếng Nhật trong cuộc sống và công việc.",
 
   /** Thông tin liên hệ — thay bằng thông tin thật */
-  contact: {
-    phone: "0900 000 000",
-    zaloPhone: "0900000000",
-    email: "lienhe@hoctiengnhatcungfumie.vn",
-    workingHours: "Tư vấn: 8:00 – 22:00 hằng ngày",
-  },
-
-  /** Mạng xã hội — thay bằng đường dẫn thật */
-  social: {
-    facebook: "https://www.facebook.com/",
-    messenger: "https://m.me/",
-    tiktok: "https://www.tiktok.com/",
-    zalo: "https://zalo.me/0900000000",
+  /**
+   * LIÊN HỆ — website chỉ hiển thị Zalo (mã QR + nút mở Zalo).
+   * Facebook, Messenger, TikTok, Email và giờ tư vấn hiện đang ẩn.
+   */
+  zalo: {
+    /** Link mở Zalo (lấy từ mã QR) */
+    link: "https://zaloapp.com/qr/p/cmglr083yayp",
+    /** Ảnh mã QR Zalo trong /public/images */
+    qrImage: "/images/zalo-qr.png",
   },
 
   /** Form đăng ký: URL nhận dữ liệu (Formspree, Google Apps Script...). Để trống = chế độ demo */
@@ -48,8 +45,16 @@ export const siteConfig = {
   /** Google Analytics 4 — điền mã G-XXXX vào biến môi trường NEXT_PUBLIC_GA_ID */
   gaId: process.env.NEXT_PUBLIC_GA_ID || "",
 
-  /** Ảnh chân dung giáo viên: đặt file vào /public/images và điền đường dẫn, ví dụ "/images/fumie.jpg" */
-  teacherPhoto: "",
+  /** Ảnh logo thương hiệu (hiển thị ở phần đầu trang chủ, mục giáo viên, cuối bài viết) */
+  brandImage: "/images/logo-fumie.jpg",
+
+  /** Bật/tắt các mục trên website */
+  show: {
+    /** Mức học phí tham khảo */
+    pricing: false,
+    /** Cảm nhận của học viên */
+    testimonials: false,
+  },
 };
 
 export const mainNav: NavItem[] = [

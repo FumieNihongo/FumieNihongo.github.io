@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Teacher } from "@/components/sections/Teacher";
 import { Method } from "@/components/sections/Method";
 import { Testimonials } from "@/components/sections/Testimonials";
+import { siteConfig } from "@/config/site";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = pageMetadata({
@@ -22,7 +23,7 @@ export default function TeacherPage() {
       />
       <Teacher full />
       <Method />
-      <Testimonials />
+      {siteConfig.show.testimonials && <Testimonials />}
       <CtaBand title="Học cùng Fumie – bắt đầu từ một buổi trao đổi" />
     </>
   );

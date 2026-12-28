@@ -14,6 +14,13 @@ export const roadmapLevels = [
     href: "/khoa-hoc/tieng-nhat-so-cap-n4/",
   },
   {
+    level: "N3",
+    jp: "中級",
+    title: "Lên trung cấp, vận dụng linh hoạt",
+    text: "Mở rộng từ vựng – Kanji – ngữ pháp N3, đọc hiểu, nghe hiểu và rèn kỹ năng diễn đạt.",
+    href: "/khoa-hoc/tieng-nhat-trung-cap-n3/",
+  },
+  {
     level: "Kaiwa",
     jp: "会話",
     title: "Phát triển giao tiếp và phản xạ",
@@ -67,6 +74,7 @@ export const teachingPrinciples = [
 export const targetLearners = [
   "Người mới bắt đầu học tiếng Nhật",
   "Người đang học N5, N4 nhưng kiến thức chưa vững",
+  "Người đã có nền tảng N4 muốn lên trung cấp N3",
   "Người biết ngữ pháp nhưng thiếu khả năng giao tiếp",
   "Người muốn giao tiếp tự nhiên hơn với người Nhật",
   "Người chuẩn bị phỏng vấn xin việc tại công ty Nhật Bản",

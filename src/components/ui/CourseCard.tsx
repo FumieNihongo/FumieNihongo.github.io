@@ -39,7 +39,7 @@ export function CourseCard({ course }: { course: Course }) {
           <p><span className="font-semibold">Mục tiêu đầu ra: </span>{course.outcomes[0]}; {course.outcomes[1].charAt(0).toLowerCase() + course.outcomes[1].slice(1)}.</p>
         </div>
 
-        <div className="mt-auto grid grid-cols-1 gap-3 pt-6 min-[420px]:grid-cols-2">
+        <div className="mt-auto grid grid-cols-1 gap-3 pt-6 min-[420px]:grid-cols-2 lg:grid-cols-1">
           <Button href={`/khoa-hoc/${course.slug}/`} variant="outline" className="px-3 text-xs sm:text-sm">XEM CHI TIẾT</Button>
           <Button href={`/lien-he/?khoa-hoc=${course.slug}#dang-ky`} className="px-3 text-xs sm:text-sm">ĐĂNG KÝ TƯ VẤN</Button>
         </div>

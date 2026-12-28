@@ -15,7 +15,7 @@ export type Cover = {
   theme: ArtTheme;
 };
 
-export type CourseLevel = "N5" | "N4" | "Kaiwa" | "Phỏng vấn";
+export type CourseLevel = "N5" | "N4" | "N3" | "Kaiwa" | "Phỏng vấn";
 
 export type Course = {
   slug: string;

@@ -115,7 +115,7 @@ export default async function PostPage({ params }: Props) {
           {post.body.map((b, i) => <Block key={i} b={b} />)}
 
           <aside className="mt-12 flex flex-col items-center gap-5 rounded-3xl bg-sakura-50 p-6 sm:flex-row">
-            <TeacherPortrait className="h-24 w-20 shrink-0" />
+            <TeacherPortrait className="h-24 w-24 shrink-0" sizes="96px" />
             <div className="text-center sm:text-left">
               <p className="font-bold">Muốn luyện tập cùng giáo viên?</p>
               <p className="mt-1 text-sm text-ink-soft">Fumie sẽ giúp bạn vận dụng kiến thức vào tình huống thực tế và sửa lỗi trực tiếp.</p>

@@ -39,11 +39,11 @@ export const faqs: FaqItem[] = [
   {
     question: "Học phí được tính như thế nào?",
     answer:
-      "Học phí tính theo buổi. Tham khảo: lớp nhóm nhỏ từ 100.000đ – 150.000đ/buổi, Kaiwa 1-1 từ 150.000đ – 220.000đ/buổi, luyện phỏng vấn tư vấn theo nhu cầu. Mức cụ thể phụ thuộc chương trình, thời lượng và hình thức học.",
+      "Học phí được tính theo buổi và phụ thuộc vào chương trình, thời lượng và hình thức học (1-1 hoặc nhóm nhỏ). Hãy để lại thông tin hoặc nhắn tin qua Zalo, Fumie sẽ tư vấn mức học phí phù hợp với bạn.",
   },
   {
     question: "Tôi có thể học thử trước khi đăng ký không?",
     answer:
-      "Bạn hãy để lại thông tin hoặc nhắn tin qua Zalo/Facebook. Fumie sẽ trao đổi trực tiếp về hình thức trải nghiệm phù hợp với nhu cầu của bạn.",
+      "Bạn hãy để lại thông tin hoặc nhắn tin qua Zalo. Fumie sẽ trao đổi trực tiếp về hình thức trải nghiệm phù hợp với nhu cầu của bạn.",
   },
 ];

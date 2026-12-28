@@ -8,8 +8,8 @@ import { Pricing } from "@/components/sections/Pricing";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = pageMetadata({
-  title: "Khóa học tiếng Nhật online: N5, N4, Kaiwa, Luyện phỏng vấn",
-  description: "Danh sách khóa học tiếng Nhật online cùng Fumie: Sơ cấp N5, Sơ cấp N4, Kaiwa giao tiếp 1-1/nhóm nhỏ và luyện phỏng vấn công ty Nhật.",
+  title: "Khóa học tiếng Nhật online: N5, N4, N3, Kaiwa, Luyện phỏng vấn",
+  description: "Danh sách khóa học tiếng Nhật online cùng Fumie: Sơ cấp N5, Sơ cấp N4, Trung cấp N3, Kaiwa giao tiếp 1-1/nhóm nhỏ và luyện phỏng vấn công ty Nhật.",
   path: "/khoa-hoc/",
 });
 
@@ -19,7 +19,7 @@ export default function CoursesPage() {
       <PageHeader
         jp="コース一覧"
         title="Khóa học tiếng Nhật cùng Fumie"
-        description="Bốn khóa học cho bốn mục tiêu – từ người mới bắt đầu đến người chuẩn bị bước vào môi trường doanh nghiệp Nhật."
+        description="Năm khóa học cho năm mục tiêu – từ người mới bắt đầu đến người chuẩn bị bước vào môi trường doanh nghiệp Nhật."
         crumbs={[{ label: "Khóa học" }]}
       />
       <section className="pt-14 sm:pt-16">

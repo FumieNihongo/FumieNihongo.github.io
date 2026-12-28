@@ -92,7 +92,7 @@ export function ContactForm() {
           Cảm ơn bạn đã quan tâm. Fumie sẽ liên hệ với bạn qua số điện thoại / Zalo đã đăng ký để tư vấn lộ trình phù hợp.
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <a href={siteConfig.social.zalo} target="_blank" rel="noopener noreferrer" className="rounded-full bg-[#0068ff] px-6 py-3 text-sm font-semibold text-white">Nhắn Zalo ngay</a>
+          <a href={siteConfig.zalo.link} target="_blank" rel="noopener noreferrer" className="rounded-full bg-[#0068ff] px-6 py-3 text-sm font-semibold text-white">Nhắn Zalo ngay</a>
           <button type="button" onClick={() => setStatus("idle")} className="rounded-full border border-rose/40 px-6 py-3 text-sm font-semibold text-rose">Gửi thêm thông tin</button>
         </div>
       </div>

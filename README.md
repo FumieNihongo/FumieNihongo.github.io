@@ -32,8 +32,9 @@ Kèm theo: `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, favicon, ảnh O
 
 | Muốn sửa | Mở file |
 |---|---|
-| Số điện thoại, Zalo, Email, Facebook, TikTok, Messenger | `src/config/site.ts` |
-| **Ảnh chân dung giáo viên** | Chép ảnh vào `public/images/fumie.jpg`, rồi điền `teacherPhoto: "/images/fumie.jpg"` trong `src/config/site.ts` |
+| Liên hệ Zalo (link + mã QR `public/images/zalo-qr.png`) | `zalo` trong `src/config/site.ts` |
+| Logo thương hiệu (`public/images/logo-fumie.jpg`) | `brandImage` trong `src/config/site.ts` |
+| **Bật/tắt mục học phí tham khảo, cảm nhận học viên** | `show` trong `src/config/site.ts` (`true` = hiện, `false` = ẩn) |
 | Menu | `mainNav` trong `src/config/site.ts` |
 | Khóa học | `src/data/courses.ts` |
 | Học phí, hình thức học | `src/data/pricing.ts` |
