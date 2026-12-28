@@ -59,10 +59,6 @@ export function Hero() {
               <p className="text-xs text-ink-soft">JLPT N1 · ĐH Hà Nội</p>
             </div>
           </div>
-          <div className="absolute top-8 -left-6 hidden rounded-2xl bg-white/90 px-4 py-3 shadow-soft backdrop-blur sm:block">
-            <p className="jp text-2xl font-bold text-rose">漢字</p>
-            <p className="text-[11px] text-ink-soft">Kanji · 文法 · 会話</p>
-          </div>
         </div>
       </div>
     </section>
