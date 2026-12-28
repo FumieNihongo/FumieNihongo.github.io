@@ -12,7 +12,7 @@ export function CtaBand({ title = "Chưa biết nên bắt đầu từ đâu?", 
           <p className="relative mx-auto mt-3 max-w-xl text-white/85">{text}</p>
           <div className="relative mt-7 flex flex-col justify-center gap-3 sm:flex-row">
             <Button href="/lien-he/#dang-ky" variant="soft" className="bg-white! text-rose! hover:bg-cream!">ĐĂNG KÝ TƯ VẤN</Button>
-            <Button href="/khoa-hoc/" className="border border-white/50 bg-transparent! shadow-none hover:bg-white/10!">Xem các khóa học</Button>
+            <Button href="/khoa-hoc/#khoa-hoc" className="border border-white/50 bg-transparent! shadow-none hover:bg-white/10!">Xem các khóa học</Button>
           </div>
         </Reveal>
       </div>
